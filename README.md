@@ -525,4 +525,9 @@ ExecStart=node server.js              ← 错误：systemd 环境里 PATH 不完
 
 ## License
 
-MIT
+本项目采用 **GNU Affero General Public License v3.0（AGPL-3.0）** 发布，Copyright (C) 2026 MakkaPakka518。
+
+- 许可证全文：[LICENSE](LICENSE)
+- 官方仓库：<https://github.com/MakkaPakka518/EmbyProxy-VPS>
+
+AGPL-3.0 允许商业使用、修改和分发，但部署者修改本项目并作为网络服务对外提供时，必须向这些网络用户提供修改后的完整对应源码。未修改的官方版本可直接部署，保留本仓库源码链接即可；闭源修改版不在授权范围内，第三方依赖仍遵循各自许可证。
